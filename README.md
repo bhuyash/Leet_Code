@@ -74,6 +74,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0204-count-primes](https://github.com/bhuyash/Leet_Code/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/bhuyash/Leet_Code/tree/master/0507-perfect-number) |
 | [1903-largest-odd-number-in-string](https://github.com/bhuyash/Leet_Code/tree/master/1903-largest-odd-number-in-string) |
+| [2413-smallest-even-multiple](https://github.com/bhuyash/Leet_Code/tree/master/2413-smallest-even-multiple) |
 | [2965-find-missing-and-repeated-values](https://github.com/bhuyash/Leet_Code/tree/master/2965-find-missing-and-repeated-values) |
 ## Dynamic Programming
 |  |
@@ -133,6 +134,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/bhuyash/Leet_Code/tree/master/0204-count-primes) |
+| [2413-smallest-even-multiple](https://github.com/bhuyash/Leet_Code/tree/master/2413-smallest-even-multiple) |
 ## Primality Test
 |  |
 | ------- |

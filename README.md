@@ -44,6 +44,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/bhuyash/Leet_Code/tree/master/0054-spiral-matrix) |
+| [0415-add-strings](https://github.com/bhuyash/Leet_Code/tree/master/0415-add-strings) |
 | [1929-concatenation-of-array](https://github.com/bhuyash/Leet_Code/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/bhuyash/Leet_Code/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
@@ -74,6 +75,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | ------- |
 | [0048-rotate-image](https://github.com/bhuyash/Leet_Code/tree/master/0048-rotate-image) |
 | [0204-count-primes](https://github.com/bhuyash/Leet_Code/tree/master/0204-count-primes) |
+| [0415-add-strings](https://github.com/bhuyash/Leet_Code/tree/master/0415-add-strings) |
 | [0507-perfect-number](https://github.com/bhuyash/Leet_Code/tree/master/0507-perfect-number) |
 | [1903-largest-odd-number-in-string](https://github.com/bhuyash/Leet_Code/tree/master/1903-largest-odd-number-in-string) |
 | [2413-smallest-even-multiple](https://github.com/bhuyash/Leet_Code/tree/master/2413-smallest-even-multiple) |
@@ -90,6 +92,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0014-longest-common-prefix](https://github.com/bhuyash/Leet_Code/tree/master/0014-longest-common-prefix) |
 | [0205-isomorphic-strings](https://github.com/bhuyash/Leet_Code/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/bhuyash/Leet_Code/tree/master/0242-valid-anagram) |
+| [0415-add-strings](https://github.com/bhuyash/Leet_Code/tree/master/0415-add-strings) |
 | [0451-sort-characters-by-frequency](https://github.com/bhuyash/Leet_Code/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/bhuyash/Leet_Code/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/bhuyash/Leet_Code/tree/master/1903-largest-odd-number-in-string) |

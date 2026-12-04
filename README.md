@@ -43,6 +43,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0125-valid-palindrome](https://github.com/bhuyash/Leet_Code/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/bhuyash/Leet_Code/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/bhuyash/Leet_Code/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3884-first-matching-character-from-both-ends](https://github.com/bhuyash/Leet_Code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
@@ -100,6 +101,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0451-sort-characters-by-frequency](https://github.com/bhuyash/Leet_Code/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/bhuyash/Leet_Code/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/bhuyash/Leet_Code/tree/master/1903-largest-odd-number-in-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/bhuyash/Leet_Code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |

@@ -90,6 +90,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | ------- |
 | [0118-pascals-triangle](https://github.com/bhuyash/Leet_Code/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/bhuyash/Leet_Code/tree/master/0119-pascals-triangle-ii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhuyash/Leet_Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## String
 |  |
 | ------- |
@@ -101,12 +102,14 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0451-sort-characters-by-frequency](https://github.com/bhuyash/Leet_Code/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/bhuyash/Leet_Code/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/bhuyash/Leet_Code/tree/master/1903-largest-odd-number-in-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhuyash/Leet_Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bhuyash/Leet_Code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/bhuyash/Leet_Code/tree/master/0011-container-with-most-water) |
 | [1903-largest-odd-number-in-string](https://github.com/bhuyash/Leet_Code/tree/master/1903-largest-odd-number-in-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhuyash/Leet_Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Trie
 |  |
 | ------- |

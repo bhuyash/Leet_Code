@@ -16,6 +16,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0048-rotate-image](https://github.com/bhuyash/Leet_Code/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/bhuyash/Leet_Code/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/bhuyash/Leet_Code/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/bhuyash/Leet_Code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/bhuyash/Leet_Code/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/bhuyash/Leet_Code/tree/master/0119-pascals-triangle-ii) |
@@ -41,6 +42,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0018-4sum](https://github.com/bhuyash/Leet_Code/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/bhuyash/Leet_Code/tree/master/0031-next-permutation) |
+| [0075-sort-colors](https://github.com/bhuyash/Leet_Code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/bhuyash/Leet_Code/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/bhuyash/Leet_Code/tree/master/0283-move-zeroes) |
@@ -126,6 +128,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | ------- |
 | [0015-3sum](https://github.com/bhuyash/Leet_Code/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/bhuyash/Leet_Code/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/bhuyash/Leet_Code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/bhuyash/Leet_Code/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/bhuyash/Leet_Code/tree/master/0229-majority-element-ii) |
@@ -189,4 +192,12 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/bhuyash/Leet_Code/tree/master/2256-minimum-average-difference) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/bhuyash/Leet_Code/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/bhuyash/Leet_Code/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->

@@ -22,6 +22,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0119-pascals-triangle-ii](https://github.com/bhuyash/Leet_Code/tree/master/0119-pascals-triangle-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/bhuyash/Leet_Code/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/bhuyash/Leet_Code/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/bhuyash/Leet_Code/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/bhuyash/Leet_Code/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/bhuyash/Leet_Code/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/bhuyash/Leet_Code/tree/master/0229-majority-element-ii) |
@@ -184,6 +185,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 |  |
 | ------- |
 | [0136-single-number](https://github.com/bhuyash/Leet_Code/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/bhuyash/Leet_Code/tree/master/0137-single-number-ii) |
 | [0645-set-mismatch](https://github.com/bhuyash/Leet_Code/tree/master/0645-set-mismatch) |
 ## Binary Search
 |  |

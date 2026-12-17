@@ -2,7 +2,7 @@ class Solution {
 public:
     vector<int> topKFrequent(vector<int>& nums, int k) {
         //bucket sort
-        map<int,int> mp;
+        unordered_map<int,int> mp;
         for(auto &i:nums)
         mp[i]++;
         vector <int> ans;

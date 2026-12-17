@@ -38,6 +38,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [2149-rearrange-array-elements-by-sign](https://github.com/bhuyash/Leet_Code/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/bhuyash/Leet_Code/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/bhuyash/Leet_Code/tree/master/2295-replace-elements-in-an-array) |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/bhuyash/Leet_Code/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/bhuyash/Leet_Code/tree/master/2965-find-missing-and-repeated-values) |
 ## Two Pointers
 |  |
@@ -75,6 +76,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0645-set-mismatch](https://github.com/bhuyash/Leet_Code/tree/master/0645-set-mismatch) |
 | [1207-unique-number-of-occurrences](https://github.com/bhuyash/Leet_Code/tree/master/1207-unique-number-of-occurrences) |
 | [2295-replace-elements-in-an-array](https://github.com/bhuyash/Leet_Code/tree/master/2295-replace-elements-in-an-array) |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/bhuyash/Leet_Code/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/bhuyash/Leet_Code/tree/master/2965-find-missing-and-repeated-values) |
 ## Union-Find
 |  |
@@ -199,6 +201,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0136-single-number](https://github.com/bhuyash/Leet_Code/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/bhuyash/Leet_Code/tree/master/0137-single-number-ii) |
 | [0645-set-mismatch](https://github.com/bhuyash/Leet_Code/tree/master/0645-set-mismatch) |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/bhuyash/Leet_Code/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 ## Binary Search
 |  |
 | ------- |

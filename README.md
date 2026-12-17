@@ -15,6 +15,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0035-search-insert-position](https://github.com/bhuyash/Leet_Code/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/bhuyash/Leet_Code/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/bhuyash/Leet_Code/tree/master/0054-spiral-matrix) |
+| [0066-plus-one](https://github.com/bhuyash/Leet_Code/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/bhuyash/Leet_Code/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/bhuyash/Leet_Code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0088-merge-sorted-array) |
@@ -90,6 +91,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/bhuyash/Leet_Code/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/bhuyash/Leet_Code/tree/master/0066-plus-one) |
 | [0204-count-primes](https://github.com/bhuyash/Leet_Code/tree/master/0204-count-primes) |
 | [0415-add-strings](https://github.com/bhuyash/Leet_Code/tree/master/0415-add-strings) |
 | [0507-perfect-number](https://github.com/bhuyash/Leet_Code/tree/master/0507-perfect-number) |

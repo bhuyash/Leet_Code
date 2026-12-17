@@ -2,7 +2,7 @@ class Solution {
 public:
     vector<int> findThePrefixCommonArray(vector<int>& A, vector<int>& B) {
         vector<int> ans(A.size(),0);
-        map<int,int> mp;
+        unordered_map<int,int> mp;
         int n=0;
         for(int i=0;i<A.size();i++)
         {

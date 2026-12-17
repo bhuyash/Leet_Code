@@ -1,27 +1,24 @@
 class Solution {
 public:
     vector<int> topKFrequent(vector<int>& nums, int k) {
-        
+        //bucket sort
         map<int,int> mp;
-        vector<int> ans;
-        for(auto i:nums)
+        for(auto &i:nums)
+        mp[i]++;
+        vector <int> ans;
+        vector<vector<int>> bucket(nums.size()+1);
+        for(auto &it: mp)
         {
-            mp[i]++;
+            bucket[it.second].push_back(it.first);
         }
-        while(k>0)
+        int n=bucket.size()-1;
+        while(ans.size()!=k)
         {
-            int max=0,num;
-            for(auto it: mp)
+            for(int j=0;j<bucket[n].size();j++)
             {
-                if(it.second>max)
-                {
-                    max=it.second;
-                    num=it.first;
-                }
+                ans.push_back(bucket[n][j]);
             }
-            ans.push_back(num);
-            mp.erase(num);
-            k--;
+            n--;
         }
         return ans;
     }

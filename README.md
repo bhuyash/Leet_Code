@@ -75,6 +75,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0347-top-k-frequent-elements](https://github.com/bhuyash/Leet_Code/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/bhuyash/Leet_Code/tree/master/0451-sort-characters-by-frequency) |
 | [0645-set-mismatch](https://github.com/bhuyash/Leet_Code/tree/master/0645-set-mismatch) |
+| [0791-custom-sort-string](https://github.com/bhuyash/Leet_Code/tree/master/0791-custom-sort-string) |
 | [1207-unique-number-of-occurrences](https://github.com/bhuyash/Leet_Code/tree/master/1207-unique-number-of-occurrences) |
 | [2295-replace-elements-in-an-array](https://github.com/bhuyash/Leet_Code/tree/master/2295-replace-elements-in-an-array) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/bhuyash/Leet_Code/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -117,6 +118,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0242-valid-anagram](https://github.com/bhuyash/Leet_Code/tree/master/0242-valid-anagram) |
 | [0415-add-strings](https://github.com/bhuyash/Leet_Code/tree/master/0415-add-strings) |
 | [0451-sort-characters-by-frequency](https://github.com/bhuyash/Leet_Code/tree/master/0451-sort-characters-by-frequency) |
+| [0791-custom-sort-string](https://github.com/bhuyash/Leet_Code/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/bhuyash/Leet_Code/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/bhuyash/Leet_Code/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhuyash/Leet_Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -149,6 +151,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0347-top-k-frequent-elements](https://github.com/bhuyash/Leet_Code/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/bhuyash/Leet_Code/tree/master/0451-sort-characters-by-frequency) |
 | [0645-set-mismatch](https://github.com/bhuyash/Leet_Code/tree/master/0645-set-mismatch) |
+| [0791-custom-sort-string](https://github.com/bhuyash/Leet_Code/tree/master/0791-custom-sort-string) |
 ## Heap (Priority Queue)
 |  |
 | ------- |

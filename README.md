@@ -31,6 +31,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0283-move-zeroes](https://github.com/bhuyash/Leet_Code/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/bhuyash/Leet_Code/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/bhuyash/Leet_Code/tree/master/0485-max-consecutive-ones) |
+| [0539-minimum-time-difference](https://github.com/bhuyash/Leet_Code/tree/master/0539-minimum-time-difference) |
 | [0645-set-mismatch](https://github.com/bhuyash/Leet_Code/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/bhuyash/Leet_Code/tree/master/0704-binary-search) |
 | [1207-unique-number-of-occurrences](https://github.com/bhuyash/Leet_Code/tree/master/1207-unique-number-of-occurrences) |
@@ -101,6 +102,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0204-count-primes](https://github.com/bhuyash/Leet_Code/tree/master/0204-count-primes) |
 | [0415-add-strings](https://github.com/bhuyash/Leet_Code/tree/master/0415-add-strings) |
 | [0507-perfect-number](https://github.com/bhuyash/Leet_Code/tree/master/0507-perfect-number) |
+| [0539-minimum-time-difference](https://github.com/bhuyash/Leet_Code/tree/master/0539-minimum-time-difference) |
 | [1903-largest-odd-number-in-string](https://github.com/bhuyash/Leet_Code/tree/master/1903-largest-odd-number-in-string) |
 | [2413-smallest-even-multiple](https://github.com/bhuyash/Leet_Code/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/bhuyash/Leet_Code/tree/master/2469-convert-the-temperature) |
@@ -120,6 +122,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0242-valid-anagram](https://github.com/bhuyash/Leet_Code/tree/master/0242-valid-anagram) |
 | [0415-add-strings](https://github.com/bhuyash/Leet_Code/tree/master/0415-add-strings) |
 | [0451-sort-characters-by-frequency](https://github.com/bhuyash/Leet_Code/tree/master/0451-sort-characters-by-frequency) |
+| [0539-minimum-time-difference](https://github.com/bhuyash/Leet_Code/tree/master/0539-minimum-time-difference) |
 | [0791-custom-sort-string](https://github.com/bhuyash/Leet_Code/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/bhuyash/Leet_Code/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/bhuyash/Leet_Code/tree/master/1903-largest-odd-number-in-string) |
@@ -153,6 +156,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0242-valid-anagram](https://github.com/bhuyash/Leet_Code/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/bhuyash/Leet_Code/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/bhuyash/Leet_Code/tree/master/0451-sort-characters-by-frequency) |
+| [0539-minimum-time-difference](https://github.com/bhuyash/Leet_Code/tree/master/0539-minimum-time-difference) |
 | [0645-set-mismatch](https://github.com/bhuyash/Leet_Code/tree/master/0645-set-mismatch) |
 | [0791-custom-sort-string](https://github.com/bhuyash/Leet_Code/tree/master/0791-custom-sort-string) |
 ## Heap (Priority Queue)

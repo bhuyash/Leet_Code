@@ -126,6 +126,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0539-minimum-time-difference](https://github.com/bhuyash/Leet_Code/tree/master/0539-minimum-time-difference) |
 | [0791-custom-sort-string](https://github.com/bhuyash/Leet_Code/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/bhuyash/Leet_Code/tree/master/0796-rotate-string) |
+| [1021-remove-outermost-parentheses](https://github.com/bhuyash/Leet_Code/tree/master/1021-remove-outermost-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/bhuyash/Leet_Code/tree/master/1903-largest-odd-number-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhuyash/Leet_Code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhuyash/Leet_Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -240,9 +241,14 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 ## Stack
 |  |
 | ------- |
+| [1021-remove-outermost-parentheses](https://github.com/bhuyash/Leet_Code/tree/master/1021-remove-outermost-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/bhuyash/Leet_Code/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/bhuyash/Leet_Code/tree/master/2104-sum-of-subarray-ranges) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/bhuyash/Leet_Code/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->

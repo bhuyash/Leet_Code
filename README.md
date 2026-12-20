@@ -38,6 +38,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [1470-shuffle-the-array](https://github.com/bhuyash/Leet_Code/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/bhuyash/Leet_Code/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhuyash/Leet_Code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/bhuyash/Leet_Code/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/bhuyash/Leet_Code/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/bhuyash/Leet_Code/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/bhuyash/Leet_Code/tree/master/2295-replace-elements-in-an-array) |
@@ -236,4 +237,12 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/bhuyash/Leet_Code/tree/master/0347-top-k-frequent-elements) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/bhuyash/Leet_Code/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/bhuyash/Leet_Code/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->

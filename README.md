@@ -100,6 +100,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | ------- |
 | [0048-rotate-image](https://github.com/bhuyash/Leet_Code/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/bhuyash/Leet_Code/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/bhuyash/Leet_Code/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/bhuyash/Leet_Code/tree/master/0204-count-primes) |
 | [0415-add-strings](https://github.com/bhuyash/Leet_Code/tree/master/0415-add-strings) |
 | [0507-perfect-number](https://github.com/bhuyash/Leet_Code/tree/master/0507-perfect-number) |
@@ -220,6 +221,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/bhuyash/Leet_Code/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/bhuyash/Leet_Code/tree/master/0069-sqrtx) |
 | [0704-binary-search](https://github.com/bhuyash/Leet_Code/tree/master/0704-binary-search) |
 ## Prefix Sum
 |  |
@@ -251,4 +253,8 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/bhuyash/Leet_Code/tree/master/1021-remove-outermost-parentheses) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/bhuyash/Leet_Code/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->

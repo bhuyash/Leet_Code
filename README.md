@@ -38,6 +38,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [1470-shuffle-the-array](https://github.com/bhuyash/Leet_Code/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/bhuyash/Leet_Code/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhuyash/Leet_Code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bhuyash/Leet_Code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/bhuyash/Leet_Code/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/bhuyash/Leet_Code/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/bhuyash/Leet_Code/tree/master/2256-minimum-average-difference) |
@@ -81,6 +82,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0645-set-mismatch](https://github.com/bhuyash/Leet_Code/tree/master/0645-set-mismatch) |
 | [0791-custom-sort-string](https://github.com/bhuyash/Leet_Code/tree/master/0791-custom-sort-string) |
 | [1207-unique-number-of-occurrences](https://github.com/bhuyash/Leet_Code/tree/master/1207-unique-number-of-occurrences) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bhuyash/Leet_Code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/bhuyash/Leet_Code/tree/master/2295-replace-elements-in-an-array) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/bhuyash/Leet_Code/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/bhuyash/Leet_Code/tree/master/2965-find-missing-and-repeated-values) |
@@ -131,6 +133,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [1021-remove-outermost-parentheses](https://github.com/bhuyash/Leet_Code/tree/master/1021-remove-outermost-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/bhuyash/Leet_Code/tree/master/1903-largest-odd-number-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhuyash/Leet_Code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bhuyash/Leet_Code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/bhuyash/Leet_Code/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhuyash/Leet_Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bhuyash/Leet_Code/tree/master/3884-first-matching-character-from-both-ends) |
@@ -181,6 +184,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0229-majority-element-ii](https://github.com/bhuyash/Leet_Code/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/bhuyash/Leet_Code/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/bhuyash/Leet_Code/tree/master/0451-sort-characters-by-frequency) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bhuyash/Leet_Code/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Enumeration
 |  |
 | ------- |

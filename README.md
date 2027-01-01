@@ -29,6 +29,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0136-single-number](https://github.com/bhuyash/Leet_Code/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/bhuyash/Leet_Code/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0162-find-peak-element](https://github.com/bhuyash/Leet_Code/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/bhuyash/Leet_Code/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/bhuyash/Leet_Code/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/bhuyash/Leet_Code/tree/master/0229-majority-element-ii) |
@@ -236,6 +237,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0069-sqrtx](https://github.com/bhuyash/Leet_Code/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/bhuyash/Leet_Code/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0162-find-peak-element](https://github.com/bhuyash/Leet_Code/tree/master/0162-find-peak-element) |
 | [0278-first-bad-version](https://github.com/bhuyash/Leet_Code/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/bhuyash/Leet_Code/tree/master/0704-binary-search) |
 ## Prefix Sum

@@ -12,6 +12,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0018-4sum](https://github.com/bhuyash/Leet_Code/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/bhuyash/Leet_Code/tree/master/0031-next-permutation) |
+| [0033-search-in-rotated-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/bhuyash/Leet_Code/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/bhuyash/Leet_Code/tree/master/0048-rotate-image) |
@@ -227,6 +228,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/bhuyash/Leet_Code/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/bhuyash/Leet_Code/tree/master/0069-sqrtx) |

@@ -230,6 +230,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/bhuyash/Leet_Code/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/bhuyash/Leet_Code/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/bhuyash/Leet_Code/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/bhuyash/Leet_Code/tree/master/0704-binary-search) |
 ## Prefix Sum
 |  |
@@ -265,4 +266,8 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/bhuyash/Leet_Code/tree/master/0069-sqrtx) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/bhuyash/Leet_Code/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->

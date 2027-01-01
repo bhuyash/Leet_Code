@@ -63,6 +63,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0088-merge-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/bhuyash/Leet_Code/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/bhuyash/Leet_Code/tree/master/0283-move-zeroes) |
+| [0392-is-subsequence](https://github.com/bhuyash/Leet_Code/tree/master/0392-is-subsequence) |
 | [0881-boats-to-save-people](https://github.com/bhuyash/Leet_Code/tree/master/0881-boats-to-save-people) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhuyash/Leet_Code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/bhuyash/Leet_Code/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -123,6 +124,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | ------- |
 | [0118-pascals-triangle](https://github.com/bhuyash/Leet_Code/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/bhuyash/Leet_Code/tree/master/0119-pascals-triangle-ii) |
+| [0392-is-subsequence](https://github.com/bhuyash/Leet_Code/tree/master/0392-is-subsequence) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/bhuyash/Leet_Code/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhuyash/Leet_Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## String
@@ -132,6 +134,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0125-valid-palindrome](https://github.com/bhuyash/Leet_Code/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/bhuyash/Leet_Code/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/bhuyash/Leet_Code/tree/master/0242-valid-anagram) |
+| [0392-is-subsequence](https://github.com/bhuyash/Leet_Code/tree/master/0392-is-subsequence) |
 | [0415-add-strings](https://github.com/bhuyash/Leet_Code/tree/master/0415-add-strings) |
 | [0451-sort-characters-by-frequency](https://github.com/bhuyash/Leet_Code/tree/master/0451-sort-characters-by-frequency) |
 | [0539-minimum-time-difference](https://github.com/bhuyash/Leet_Code/tree/master/0539-minimum-time-difference) |

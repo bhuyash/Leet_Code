@@ -39,6 +39,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0539-minimum-time-difference](https://github.com/bhuyash/Leet_Code/tree/master/0539-minimum-time-difference) |
 | [0645-set-mismatch](https://github.com/bhuyash/Leet_Code/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/bhuyash/Leet_Code/tree/master/0704-binary-search) |
+| [0881-boats-to-save-people](https://github.com/bhuyash/Leet_Code/tree/master/0881-boats-to-save-people) |
 | [1207-unique-number-of-occurrences](https://github.com/bhuyash/Leet_Code/tree/master/1207-unique-number-of-occurrences) |
 | [1470-shuffle-the-array](https://github.com/bhuyash/Leet_Code/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/bhuyash/Leet_Code/tree/master/1929-concatenation-of-array) |
@@ -62,6 +63,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0088-merge-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/bhuyash/Leet_Code/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/bhuyash/Leet_Code/tree/master/0283-move-zeroes) |
+| [0881-boats-to-save-people](https://github.com/bhuyash/Leet_Code/tree/master/0881-boats-to-save-people) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhuyash/Leet_Code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/bhuyash/Leet_Code/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bhuyash/Leet_Code/tree/master/3884-first-matching-character-from-both-ends) |
@@ -146,6 +148,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/bhuyash/Leet_Code/tree/master/0011-container-with-most-water) |
+| [0881-boats-to-save-people](https://github.com/bhuyash/Leet_Code/tree/master/0881-boats-to-save-people) |
 | [1903-largest-odd-number-in-string](https://github.com/bhuyash/Leet_Code/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhuyash/Leet_Code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Trie
@@ -172,6 +175,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0539-minimum-time-difference](https://github.com/bhuyash/Leet_Code/tree/master/0539-minimum-time-difference) |
 | [0645-set-mismatch](https://github.com/bhuyash/Leet_Code/tree/master/0645-set-mismatch) |
 | [0791-custom-sort-string](https://github.com/bhuyash/Leet_Code/tree/master/0791-custom-sort-string) |
+| [0881-boats-to-save-people](https://github.com/bhuyash/Leet_Code/tree/master/0881-boats-to-save-people) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -278,4 +282,8 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/bhuyash/Leet_Code/tree/master/0278-first-bad-version) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/bhuyash/Leet_Code/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->

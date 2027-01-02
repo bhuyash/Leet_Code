@@ -37,6 +37,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0347-top-k-frequent-elements](https://github.com/bhuyash/Leet_Code/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/bhuyash/Leet_Code/tree/master/0485-max-consecutive-ones) |
 | [0539-minimum-time-difference](https://github.com/bhuyash/Leet_Code/tree/master/0539-minimum-time-difference) |
+| [0540-single-element-in-a-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0540-single-element-in-a-sorted-array) |
 | [0645-set-mismatch](https://github.com/bhuyash/Leet_Code/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/bhuyash/Leet_Code/tree/master/0704-binary-search) |
 | [0881-boats-to-save-people](https://github.com/bhuyash/Leet_Code/tree/master/0881-boats-to-save-people) |
@@ -246,6 +247,7 @@ A collection of my LeetCode solutions in C++, documenting my journey of learning
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/bhuyash/Leet_Code/tree/master/0162-find-peak-element) |
 | [0278-first-bad-version](https://github.com/bhuyash/Leet_Code/tree/master/0278-first-bad-version) |
+| [0540-single-element-in-a-sorted-array](https://github.com/bhuyash/Leet_Code/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/bhuyash/Leet_Code/tree/master/0704-binary-search) |
 ## Prefix Sum
 |  |
